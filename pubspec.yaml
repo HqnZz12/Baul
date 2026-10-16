@@ -1,0 +1,54 @@
+name: baul_de_fotos
+description: "Aplicación móvil Android para gestión local ultrasegura de fotos con anti-captura, cámara privada, edición IA, sincronización periódica en segundo plano y nube cifrada."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 1. Modo Anti-Captura de Pantalla (FLAG_SECURE)
+  flutter_windowmanager: ^0.2.0
+
+  # 2. Cámara Privada interna de la app (sin guardar en galería pública)
+  camera: ^0.11.0+2
+
+  # 3. Selección y recorte de imágenes
+  image_picker: ^1.1.2
+  image_cropper: ^8.0.2
+
+  # 4. Inteligencia Artificial para mejora y edición de fotos (Google Gemini API)
+  google_generative_ai: ^0.4.6
+
+  # 5. Cifrado criptográfico local AES-256
+  encrypt: ^5.0.3
+  crypto: ^3.0.3
+
+  # 6. Almacenamiento local privado del celular
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+  # 7. Autenticación Google y Google Drive API
+  google_sign_in: ^6.2.1
+  googleapis: ^13.2.0
+  googleapis_auth: ^1.6.0
+  extension_google_sign_in_as_googleapis_auth: ^2.0.12
+
+  # 8. Servicio de Sincronización en Segundo Plano (WorkManager de Android)
+  workmanager: ^0.5.2
+
+  # 9. Persistencia y utilidades UI
+  shared_preferences: ^2.3.2
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
